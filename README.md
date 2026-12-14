@@ -2,6 +2,8 @@
 
 Local 2–4 player couch co-op splitscreen mod for ReSkate.
 
+**Download on Thunderstore:** https://thunderstore.io/c/reskate/p/Windex/Splitscreen/
+
 ## Features
 - **2–4 Player Local Co-Op**: Play with up to 4 players on one PC across San Vansterdam and custom maps, in both Online and Offline Mode.
 - **Drop-In / Drop-Out (START-to-Join)**: Press **START** on any unassigned controller to join immediately (including concurrent joins) without waiting on other loading instances, or drop out cleanly at any time.
